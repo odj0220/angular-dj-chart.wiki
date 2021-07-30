@@ -149,8 +149,8 @@ line, lineSymbol 일때 라인을 smooth 하게 그릴지 선택
 
 ```tsx
 composite = new DjChartOption({
-	data:[
-		{key: ['티셔츠', '20200201'], value: 860},
+  data:[
+    {key: ['티셔츠', '20200201'], value: 860},
     {key: ['팬츠', '20200201'], value: 635},
     {key: ['풀오버', '20200201'], value: 462},
     {key: ['원피스', '20200201'], value: 454},
@@ -211,8 +211,8 @@ composite = new DjChartOption({
     {key: ['최고기온', '20200206'], value: 18},
     {key: ['평균기온', '20200206'], value: 15},
   ],
-	type: 'composite',
-	colors: {
+  type: 'composite',
+  colors: {
     '티셔츠': '#1f77b4',
     '팬츠': '#ff7f0e',
     '풀오버': '#2ca02c',
@@ -226,7 +226,7 @@ composite = new DjChartOption({
 		'최고기온': '#1f77b4',
     '평균기온': '#ff7f0e',
   },
-	legends: {
+  legends: {
     '티셔츠': '티셔츠',
     '팬츠': '팬츠',
     '풀오버': '풀오버',
@@ -238,10 +238,10 @@ composite = new DjChartOption({
     '자켓': '자켓',
     '베스트': '베스트',
     '점퍼': '점퍼',
-		'최고기온': '최고기온',
+    '최고기온': '최고기온',
     '평균기온': '평균기온',
   },
-	seriesTypes: {
+  seriesTypes: {
     '티셔츠': 'bar',
     '팬츠': 'bar',
     '풀오버': 'bar',
