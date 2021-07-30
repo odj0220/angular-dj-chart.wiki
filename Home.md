@@ -71,14 +71,14 @@ legend로 표기될 이름 또는 화면상에 표기될 이름을 나타냄, �
 
 [dcChart](https://www.notion.so/dcChart-2609315ec0af4f2e84f998938995c5c6)
 
-# WISE-CHART-OPTION
+# DJ-CHART-OPTION
 
 ## create
 
 json object를 이용하여 생성. type 별로 필요한 옵션이 정의 되어있음
 
 ```tsx
-compositeChart = new WiseChartOption({
+compositeChart = new DJChartOption({
 	type: 'composite',
   seriesTypes: {
 		'티셔츠': 'lineSymbol',
@@ -120,13 +120,13 @@ compositeChart = new WiseChartOption({
 create시 data를 json에 포함하여 생성할 수 있지만 데이터가 갱신 되거나 비동기로 받을때 setData를 이용하여 데이터를 적용
 
 ```tsx
-this.compositeChart = new WiseChartOption(...);
+this.compositeChart = new DjChartOption(...);
 this.compositeChart.setData(data)
 ```
 
 ## setAxisOption()
 
-wise-chart 내부에서 사용되는 함수로 wiseChartOption에 "data" 와 "yAxisOptions" 가 설정 되어 있을 경우만 정상 동작 가능
+dj-chart 내부에서 사용되는 함수로 djChartOption에 "data" 와 "yAxisOptions" 가 설정 되어 있을 경우만 정상 동작 가능
 
 ```tsx
 if (option.type === 'composite') {
@@ -139,7 +139,7 @@ if (option.type === 'composite') {
 현재 차트의 key 목록을 반환, "data" 가 set 되어 있을 경우만 정상 동작
 
 ```tsx
-this.compositeChart = new WiseChartOption(...);
+this.compositeChart = new DjChartOption(...);
 const keys = this.compositeChart.getKeys();
 ```
 
@@ -148,6 +148,6 @@ const keys = this.compositeChart.getKeys();
 차트에 반영된 데이터를 이용하여 legend를 생성 할 수 있는 정보를 리턴
 
 ```tsx
-this.compositeChart = new WiseChartOption(...);
+this.compositeChart = new DjChartOption(...);
 const legendList = this.compositeChart.getLegends();
 ```
