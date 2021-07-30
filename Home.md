@@ -65,11 +65,11 @@ legend로 표기될 이름 또는 화면상에 표기될 이름을 나타냄, �
 
 [pieChart](https://github.com/odj0220/angular-dj-chart/wiki/pieChart)
 
-[cloudChart](https://www.notion.so/cloudChart-ccf3afd7092f4811bb9c8f8cb6ffcdf3)
+[cloudChart](https://github.com/odj0220/angular-dj-chart/wiki/cloudChart)
 
-[composite](https://www.notion.so/composite-086476fd371e42debf621bed3ce5a1cf)
+[composite](https://github.com/odj0220/angular-dj-chart/wiki/composite)
 
-[dcChart](https://www.notion.so/dcChart-2609315ec0af4f2e84f998938995c5c6)
+[dcChart](https://github.com/odj0220/angular-dj-chart/wiki/dcChart)
 
 # DJ-CHART-OPTION
 
@@ -79,9 +79,9 @@ json object를 이용하여 생성. type 별로 필요한 옵션이 정의 되�
 
 ```tsx
 compositeChart = new DJChartOption({
-	type: 'composite',
+  type: 'composite',
   seriesTypes: {
-		'티셔츠': 'lineSymbol',
+    '티셔츠': 'lineSymbol',
     '원피스': 'stepLine',
     '팬츠': 'line',
     '풀오버': 'symbol',
