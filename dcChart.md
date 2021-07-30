@@ -12,8 +12,8 @@ const runDimension = ndx.dimension(d => +d.Run);
 const speedSumGroup = runDimension.group().reduceSum(d => d.Speed * d.Run / 1000);
 
 this.dcChart = new DjChartOption({
-	**type: 'dcChart',
-  dcChart: 'barChart',**
+  type: 'dcChart',
+  dcChart: 'barChart',
   x: d3.scaleLinear().domain([6, 20]),
   brushOn: false,
   yAxisLabel: 'This is the Y Axis!',
