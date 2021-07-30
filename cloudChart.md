@@ -13,7 +13,7 @@ onClick funtion을 override 하기위해 사용하며 (data, mouseEvent) 를 제
 # Example
 
 ```tsx
-cloudChart = new WiseChartOption({
+cloudChart = new DjChartOption({
 	data: [
     {"key": ['베스트'], "value": 603},
     {"key": ['이너탑'], "value": 533},
@@ -50,5 +50,5 @@ cloudChart = new WiseChartOption({
 ```
 
 ```html
-<wise-chart [option]="cloudChart">
+<dj-chart [option]="cloudChart">
 ```
