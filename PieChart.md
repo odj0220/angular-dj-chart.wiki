@@ -21,7 +21,7 @@ onClick funtion을 override 하기위해 사용하며 (data, mouseEvent) 를 제
 # Example
 
 ```tsx
-pieChart = new WiseChartOption({
+pieChart = new DjChartOption({
 	data: [
 		{key: ['봄'], value: 30802},
 		{key: ['여름'], value: 20539},
@@ -35,5 +35,5 @@ pieChart = new WiseChartOption({
 ```
 
 ```html
-<wise-chart [option]="pieChart">
+<dj-chart [option]="pieChart">
 ```
